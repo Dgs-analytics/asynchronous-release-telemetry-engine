@@ -272,7 +272,7 @@ Create each view from **Views**, then **+ Create a view**.
 
 > ⚠️ **[OPERATIONAL SYSTEM TRAP]**: The matrix plots two raw fields; it does not draw the band thresholds and does not show the `Funds At Risk` override. Read the band from `Priority Band` in `VIEW-02`, not from bubble position.
 
-**Screenshots for `assets/`:** `VIEW-01` becomes `assets/jpd_matrix_view.png`; `VIEW-02` becomes `assets/jpd_list_view.png`. The automation audit log (Section 8.1) becomes `assets/jpd_automation_audit.png`.
+**Evidence in `assets/`:** `VIEW-01` is shown in `assets/jpd_matrix_view.png` and `VIEW-02` in `assets/jpd_list_view.png`. The automation audit log (Section 8.1) is shown in `assets/jpd_automation_audit.png`.
 
 ### 7.2 Behavior observed while building the views
 
